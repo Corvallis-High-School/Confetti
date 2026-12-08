@@ -41,5 +41,9 @@ Make it fun by adding these characteristics to make your confetti look realistic
 - Drift: a little side-to-side movement as it falls
 - Burst: new confetti appears where you click
 - Instead of restarting the confetti when it reaches the bottom:
-   - have them accumulate until the last one reaches the bottom
-   - then ask the user if they want to restart 
+  - have them accumulate until the last one reaches the bottom
+  - then ask the user if they want to restart
+  - If they do,
+    - delete all the pieces
+    - and start again
+  - End the program if they do not want to restart
